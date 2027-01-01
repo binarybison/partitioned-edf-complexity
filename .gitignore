@@ -1,0 +1,20 @@
+# Rocq
+*.vo
+*.vos
+*.vok
+*.glob
+*.aux
+.lia.cache
+.nia.cache
+Makefile.rocq
+Makefile.rocq.conf
+.Makefile.rocq.d
+build.log
+
+# opam
+_opam/
+
+# Python
+__pycache__/
+
+.DS_Store

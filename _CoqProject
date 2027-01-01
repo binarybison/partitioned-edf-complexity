@@ -1,0 +1,40 @@
+-Q theories PartitionedEDF
+-arg -w
+-arg -notation-overridden,-projection-no-head-constant,-ambiguous-paths
+
+theories/uniprocessor/demand_supply.v
+theories/uniprocessor/necessity.v
+theories/uniprocessor/scp_reduction.v
+theories/uniprocessor/prosa_bridge.v
+theories/uniprocessor/realization.v
+theories/uniprocessor/feasibility.v
+theories/uniprocessor/witness_horizon.v
+theories/uniprocessor/poly_bitlen.v
+theories/uniprocessor/hardness_end_to_end.v
+
+theories/transformation/partitioned_scp.v
+theories/transformation/pedf_rider_reduction.v
+theories/transformation/pscp_construction.v
+theories/transformation/pscp_crt.v
+theories/transformation/pscp_link.v
+theories/transformation/partitioned_scp_complete.v
+theories/transformation/pedf_sigma2_capstone.v
+
+theories/strong_pscp/budget0_rule.v
+theories/strong_pscp/gadgets.v
+theories/strong_pscp/residue_compat.v
+theories/strong_pscp/source.v
+theories/strong_pscp/graph.v
+theories/strong_pscp/pool.v
+theories/strong_pscp/inventory.v
+theories/strong_pscp/forced.v
+theories/strong_pscp/colouring.v
+theories/strong_pscp/hardness.v
+theories/strong_pscp/supply.v
+theories/strong_pscp/schedulability.v
+theories/strong_pscp/edf_strict.v
+theories/strong_pscp/density.v
+theories/strong_pscp/witness_nx1.v
+theories/strong_pscp/fixed_m.v
+theories/strong_pscp/edf_syn.v
+theories/strong_pscp/main_theorems.v

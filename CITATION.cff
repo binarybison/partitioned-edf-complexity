@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this development, please cite the paper."
+title: "Partitioned EDF Schedulability is Sigma_2^p-complete: the Hardness Reduction in Rocq"
+type: software
+license: BSD-2-Clause
+repository-code: "https://github.com/binarybison/partitioned-edf-complexity"
+authors:
+  - {given-names: Sanjoy, family-names: Baruah}
+  - {given-names: Pontus, family-names: Ekberg}
+  - {given-names: Nathan, family-names: Fisher}
+  - {given-names: Christopher, family-names: Harbourne}
+  - {given-names: Bryan C., family-names: Ward}
+preferred-citation:
+  type: unpublished
+  title: "AI-assisted Proof Discovery in Real-Time Scheduling: Partitioned EDF Schedulability is Sigma_2^p-complete"
+  authors:
+    - {given-names: Sanjoy, family-names: Baruah}
+    - {given-names: Pontus, family-names: Ekberg}
+    - {given-names: Nathan, family-names: Fisher}
+    - {given-names: Christopher, family-names: Harbourne}
+    - {given-names: Bryan C., family-names: Ward}

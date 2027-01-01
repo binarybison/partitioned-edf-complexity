@@ -1,0 +1,33 @@
+opam-version: "2.0"
+version: "dev"
+synopsis: "The reduction from exists-forall-3-DNF to partitioned EDF schedulability, in Rocq"
+description: """
+A machine-checked proof that the reduction from exists-forall-3-DNF to
+partitioned EDF schedulability of constrained-deadline sporadic and synchronous
+periodic tasks is correct, down to the EDF schedule of the Prosa library.
+"""
+maintainer: "Bryan C. Ward"
+authors: [
+  "Sanjoy Baruah"
+  "Pontus Ekberg"
+  "Nathan Fisher"
+  "Christopher Harbourne"
+  "Bryan C. Ward"
+]
+license: "BSD-2-Clause"
+homepage: "https://github.com/binarybison/partitioned-edf-complexity"
+bug-reports: "https://github.com/binarybison/partitioned-edf-complexity/issues"
+dev-repo: "git+https://github.com/binarybison/partitioned-edf-complexity.git"
+depends: [
+  "rocq-core" {>= "9.2" & < "9.3~"}
+  "rocq-stdlib"
+  "rocq-hierarchy-builder"
+  "coq-mathcomp-algebra" {>= "2.6" & < "2.7~"}
+  "coq-mathcomp-zify" {>= "1.7.0"}
+  "rocq-prosa" {= "0.7"}
+]
+pin-depends: [
+  ["rocq-prosa.0.7" "git+https://github.com/PROSA-Project/prosa.git#v0.7"]
+]
+build: [make "-j%{jobs}%"]
+install: [make "install"]
